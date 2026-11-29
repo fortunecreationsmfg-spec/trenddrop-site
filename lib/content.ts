@@ -46,6 +46,14 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "Clip-On Book Light",
+    blurb: "A rechargeable 9-LED gooseneck light that clips onto your book so you can read in bed with the lights off.",
+    priceLabel: "$9",
+    amazonUrl: "https://www.amazon.com/dp/B08GG42WXY?tag=nomoreforev05-20",
+    shortUrl: "https://youtube.com/shorts/z2MdUACs9BQ",
+    icon: "📖",
+  },
+  {
     name: "Handheld Milk Frother",
     blurb: "A spinning whisk wand that turns plain milk into creamy cafe-style foam in seconds.",
     priceLabel: "$8",
