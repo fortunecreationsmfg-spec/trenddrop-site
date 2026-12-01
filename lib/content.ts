@@ -46,6 +46,14 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "Phomemo Mini Label Maker",
+    blurb: "A pocket-size Bluetooth label maker that prints neat labels from your phone, great for organizing pantry jars, school supplies and storage bins.",
+    priceLabel: "$18",
+    amazonUrl: "https://www.amazon.com/dp/B08HVMF9QL?tag=nomoreforev05-20",
+    shortUrl: "https://youtube.com/shorts/mGS4RKgKXkE",
+    icon: "🏷️",
+  },
+  {
     name: "Clip-On Book Light",
     blurb: "A rechargeable 9-LED gooseneck light that clips onto your book so you can read in bed with the lights off.",
     priceLabel: "$9",
