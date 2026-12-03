@@ -46,6 +46,14 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "Fluffy Bubble Faux Fur Throw",
+    blurb: "A thick, cloud-soft faux fur throw with a puffy bubble texture that makes any couch instantly cozy for winter.",
+    priceLabel: "$40",
+    amazonUrl: "https://www.amazon.com/dp/B0F5N67VDV?tag=nomoreforev05-20",
+    shortUrl: "https://youtube.com/shorts/WDCVSXjJdZI",
+    icon: "☁️",
+  },
+  {
     name: "Phomemo Mini Label Maker",
     blurb: "A pocket-size Bluetooth label maker that prints neat labels from your phone, great for organizing pantry jars, school supplies and storage bins.",
     priceLabel: "$18",
