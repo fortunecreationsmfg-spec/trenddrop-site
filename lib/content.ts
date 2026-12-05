@@ -46,6 +46,14 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "OJA Hand-Blown Crystal Wine Glasses (Set of 2)",
+    blurb: "Ultra-thin hand-blown crystal red wine glasses, 15 oz, the thin \"crispy\" glasses all over TikTok.",
+    priceLabel: "$24",
+    amazonUrl: "https://www.amazon.com/dp/B08BL86PRV?tag=nomoreforev05-20",
+    shortUrl: "https://youtube.com/shorts/WYQ5GRzaBQc",
+    icon: "🍷",
+  },
+  {
     name: "Fluffy Bubble Faux Fur Throw",
     blurb: "A thick, cloud-soft faux fur throw with a puffy bubble texture that makes any couch instantly cozy for winter.",
     priceLabel: "$40",
