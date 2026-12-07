@@ -46,6 +46,14 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "BAIMEI Jade Roller & Gua Sha Set",
+    blurb: "A cool jade face roller plus a heart-shaped gua sha stone, the TikTok depuffing combo.",
+    priceLabel: "$13",
+    amazonUrl: "https://www.amazon.com/dp/B08YN3KC2Z?tag=nomoreforev05-20",
+    shortUrl: "https://youtube.com/shorts/b8ZpRjrGDvI",
+    icon: "💆",
+  },
+  {
     name: "OJA Hand-Blown Crystal Wine Glasses (Set of 2)",
     blurb: "Ultra-thin hand-blown crystal red wine glasses, 15 oz, the thin \"crispy\" glasses all over TikTok.",
     priceLabel: "$24",
