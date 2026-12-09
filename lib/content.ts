@@ -46,6 +46,14 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "Jack & Rose Travel Steamer",
+    blurb: "A travel-size handheld steamer and iron 2-in-1 that heats up in about 15 seconds.",
+    priceLabel: "$40",
+    amazonUrl: "https://www.amazon.com/dp/B0CF88RN17?tag=nomoreforev05-20",
+    shortUrl: "https://youtube.com/shorts/CpJ5GQdZ8XA",
+    icon: "👔",
+  },
+  {
     name: "BAIMEI Jade Roller & Gua Sha Set",
     blurb: "A cool jade face roller plus a heart-shaped gua sha stone, the TikTok depuffing combo.",
     priceLabel: "$13",
