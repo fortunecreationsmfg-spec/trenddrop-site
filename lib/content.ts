@@ -46,6 +46,26 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "bella Fits-anywhere 2-Slice Slim Toaster",
+    blurb: "A slim 2-slice toaster with long, extra-wide slots, in a Blossom pink finish, popular on TikTok.",
+    priceLabel: "$25",
+    amazonUrl: "https://www.amazon.com/dp/B0CZPF85JY?tag=nomoreforev05-20",
+    icon: "🍞",
+  },
+  {
+    name: "WEILAILUX Cordless Waterproof Shower Lamp",
+    blurb: "A rechargeable, touch-dimming cordless lamp with a wood-grain base and an IP44 water-resistance rating, made for bathrooms and outdoor spaces.",
+    priceLabel: "$36",
+    amazonUrl: "https://www.amazon.com/dp/B09Z7YWHRY?tag=nomoreforev05-20",
+    icon: "💡",
+  },
+  {
+    name: "HydroJug Traveler 40oz Insulated Water Bottle",
+    blurb: "A 40 oz triple-wall insulated stainless steel bottle with a handle and flip straw lid, one of this week's top viral Amazon finds.",
+    amazonUrl: "https://www.amazon.com/dp/B0CRMSW943?tag=nomoreforev05-20",
+    icon: "🥤",
+  },
+  {
     name: "Jack & Rose Travel Steamer",
     blurb: "A travel-size handheld steamer and iron 2-in-1 that heats up in about 15 seconds.",
     priceLabel: "$40",
