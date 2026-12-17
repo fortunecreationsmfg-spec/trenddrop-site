@@ -46,6 +46,13 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "BIODANCE Bio-Collagen Real Deep Mask (4 Pack)",
+    blurb: "Overnight hydrogel collagen sheet masks that turn clear as they absorb, the Korean skincare mask all over TikTok.",
+    priceLabel: "$16",
+    amazonUrl: "https://www.amazon.com/dp/B0B2RM68G2?tag=nomoreforev05-20",
+    icon: "🧖",
+  },
+  {
     name: "bella Fits-anywhere 2-Slice Slim Toaster",
     blurb: "A slim 2-slice toaster with long, extra-wide slots, in a Blossom pink finish, popular on TikTok.",
     priceLabel: "$25",
