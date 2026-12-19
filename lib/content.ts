@@ -46,6 +46,13 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "nodpod Gentle Pressure Weighted Sleep Mask",
+    blurb: "A strap-free, four-pod weighted blackout sleep mask for side and back sleepers that's all over TikTok.",
+    priceLabel: "$38",
+    amazonUrl: "https://www.amazon.com/dp/B01E7YKBQ2?tag=nomoreforev05-20",
+    icon: "😴",
+  },
+  {
     name: "BIODANCE Bio-Collagen Real Deep Mask (4 Pack)",
     blurb: "Overnight hydrogel collagen sheet masks that turn clear as they absorb, the Korean skincare mask all over TikTok.",
     priceLabel: "$16",
