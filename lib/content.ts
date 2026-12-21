@@ -46,6 +46,13 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "SUSTEAS Rotary Cheese Grater",
+    blurb: "A hand-crank rotary grater with a strong suction base and five interchangeable blades for shredding cheese, veggies, and nuts.",
+    priceLabel: "$25",
+    amazonUrl: "https://www.amazon.com/dp/B0C2CK11L9?tag=nomoreforev05-20",
+    icon: "🧀",
+  },
+  {
     name: "nodpod Gentle Pressure Weighted Sleep Mask",
     blurb: "A strap-free, four-pod weighted blackout sleep mask for side and back sleepers that's all over TikTok.",
     priceLabel: "$38",
