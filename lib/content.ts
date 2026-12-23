@@ -46,6 +46,13 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "Nekteck Shiatsu Neck & Back Massager",
+    blurb: "A corded 3D deep-tissue kneading massager with soothing heat and three speeds for neck, shoulder, and back relief.",
+    priceLabel: "$37",
+    amazonUrl: "https://www.amazon.com/dp/B0DHL5WS49?tag=nomoreforev05-20",
+    icon: "💆",
+  },
+  {
     name: "SUSTEAS Rotary Cheese Grater",
     blurb: "A hand-crank rotary grater with a strong suction base and five interchangeable blades for shredding cheese, veggies, and nuts.",
     priceLabel: "$25",
