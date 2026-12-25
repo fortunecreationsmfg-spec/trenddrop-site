@@ -46,6 +46,13 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "Bellavita Luxury Honey Oud Eau de Parfum",
+    blurb: "A sweet, warm unisex Arabic perfume with honey, bergamot, rose, amber, and oud notes — one of TikTok's top viral fragrances.",
+    priceLabel: "$21",
+    amazonUrl: "https://www.amazon.com/dp/B09X5BQ969?tag=nomoreforev05-20",
+    icon: "🍯",
+  },
+  {
     name: "Nekteck Shiatsu Neck & Back Massager",
     blurb: "A corded 3D deep-tissue kneading massager with soothing heat and three speeds for neck, shoulder, and back relief.",
     priceLabel: "$37",
