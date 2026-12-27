@@ -46,6 +46,13 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "ColourPop Shadow Stix Cream Eyeshadow Stick (Plum Tart)",
+    blurb: "A creamy, long-lasting eyeshadow stick with a built-in sharpener for quick swipe-and-blend color — one of TikTok's top viral makeup picks.",
+    priceLabel: "$9",
+    amazonUrl: "https://www.amazon.com/dp/B0D3272W9T?tag=nomoreforev05-20",
+    icon: "✨",
+  },
+  {
     name: "Bellavita Luxury Honey Oud Eau de Parfum",
     blurb: "A sweet, warm unisex Arabic perfume with honey, bergamot, rose, amber, and oud notes — one of TikTok's top viral fragrances.",
     priceLabel: "$21",
