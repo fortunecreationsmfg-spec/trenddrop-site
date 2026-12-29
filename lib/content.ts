@@ -46,6 +46,13 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "NOONI Korean Lip Oil (Appleberry)",
+    blurb: "A hydrating, pH color-changing K-beauty lip oil with a glossy, non-sticky tint — one of TikTok's top viral beauty picks.",
+    priceLabel: "$15",
+    amazonUrl: "https://www.amazon.com/dp/B07CG7JCT8?tag=nomoreforev05-20",
+    icon: "🍎",
+  },
+  {
     name: "ColourPop Shadow Stix Cream Eyeshadow Stick (Plum Tart)",
     blurb: "A creamy, long-lasting eyeshadow stick with a built-in sharpener for quick swipe-and-blend color — one of TikTok's top viral makeup picks.",
     priceLabel: "$9",
