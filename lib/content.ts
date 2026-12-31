@@ -46,6 +46,13 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "SKIN1004 Hyalu-Cica Water-Fit Sun Serum SPF 50",
+    blurb: "A lightweight, serum-like Korean sunscreen with centella and hyaluronic acid that hydrates with no white cast — one of TikTok's top viral skincare picks.",
+    priceLabel: "$14",
+    amazonUrl: "https://www.amazon.com/dp/B0FXH5LHN8?tag=nomoreforev05-20",
+    icon: "☀️",
+  },
+  {
     name: "NOONI Korean Lip Oil (Appleberry)",
     blurb: "A hydrating, pH color-changing K-beauty lip oil with a glossy, non-sticky tint — one of TikTok's top viral beauty picks.",
     priceLabel: "$15",
