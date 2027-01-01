@@ -46,6 +46,13 @@ export type TrendingFind = {
 
 export const TRENDING_FINDS: TrendingFind[] = [
   {
+    name: "OANVA 2-in-1 Facial & Eyebrow Trimmer",
+    blurb: "The rechargeable face razor and brow shaper TikTok can't stop buying — painless peach fuzz and brow cleanup in one pocket tool.",
+    priceLabel: "$16",
+    amazonUrl: "https://www.amazon.com/dp/B0H3PQ9RMY?tag=nomoreforev05-20",
+    icon: "✨",
+  },
+  {
     name: "SKIN1004 Hyalu-Cica Water-Fit Sun Serum SPF 50",
     blurb: "A lightweight, serum-like Korean sunscreen with centella and hyaluronic acid that hydrates with no white cast — one of TikTok's top viral skincare picks.",
     priceLabel: "$14",
